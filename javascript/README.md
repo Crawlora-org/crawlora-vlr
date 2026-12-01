@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted VLR.gg API.
 It exposes 23 API endpoints for Valorant matches, events, results, rankings, statistics, news, and forum data through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-javascript-homepage). It does not run a browser or scrape VLR.gg locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by VLR.gg or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-javascript-pricing)
+
 ## Install
 
 ```sh

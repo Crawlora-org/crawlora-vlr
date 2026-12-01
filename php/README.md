@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted VLR.gg API at `https://api.crawlora.net/api/v1`. It exposes 23 endpoints covering Valorant matches, events, results, rankings, statistics, news, and forum data. It does not call or scrape VLR.gg directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-php-pricing)
+
 ## Install
 
 ```sh

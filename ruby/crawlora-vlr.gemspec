@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-vlr"
   spec.version = Crawlora::Vlr::VERSION
   spec.summary = "VLR.gg API client for Crawlora (23 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted VLR.gg API. Covers Valorant matches, events, results, rankings, statistics, news, and forum data across 23 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted VLR.gg API. Access Valorant matches, events, results, rankings, statistics, news, and forum data. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

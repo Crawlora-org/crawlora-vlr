@@ -1,7 +1,7 @@
 {
   "name": "@crawlora-org/vlr",
   "version": "0.2.0",
-  "description": "Crawlora VLR.gg API client with 23 endpoints for Valorant matches, events, results, rankings, statistics, news, and forum data",
+  "description": "JavaScript and TypeScript client for Crawlora's hosted VLR.gg API. Access Valorant matches, events, results, rankings, statistics, news, and forum data.",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=vlr-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-vlr/issues" },
   "keywords": ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "vlr", "vlr-gg", "vlr-api", "vlr-gg-api", "vlr-scraper", "vlr-gg-scraper", "vlr-data", "vlr-gg-data", "vlr-valorant-matches", "vlr-events", "vlr-results", "vlr-rankings", "vlr-statistics", "vlr-news", "vlr-forum-data"],
